@@ -1,4 +1,4 @@
-# Sadari 프로젝트 Wiki
+# Sadari Wiki
 
 > 읽고, 기록하고, 함께 성장하는 독서 기록 플랫폼
 
